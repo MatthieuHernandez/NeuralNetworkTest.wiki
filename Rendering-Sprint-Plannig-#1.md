@@ -1,5 +1,5 @@
-# completed tasks
+## completed tasks
 
-# tasks for the next sprint
+## tasks for the next sprint
 
-# global state of progress
+## global state of progress
